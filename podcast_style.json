@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY GEORGIAN",
+ "language": "Georgian",
+ "native_label": "GEORGIAN",
+ "level": "A2",
+ "speaking": "laparakobs",
+ "listening": "usmens",
+ "host1": "GIORGI",
+ "host2": "NINO",
+ "site": "velocitygeorgian.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSansGeorgian-Bold.ttf",
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "ka"
+}
